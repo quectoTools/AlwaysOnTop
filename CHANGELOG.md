@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://github.com/quectoTools/quectoTools/blob/036f9d34f79d2484deffde34f349fe52611e3f43/githubLogo.svg" width="160" alt="quectoTools Logo" />
+</p>
+<h1 align="center">quectoTools</h1>
+<p align="center">Lightweight, zero-bloat utilities for everyday workflows.</p>
 # Changelog
 
 All notable changes to **AlwaysOnTop** will be documented in this file.
