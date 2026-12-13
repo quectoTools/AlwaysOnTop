@@ -3,6 +3,7 @@
 </p>
 <h1 align="center">quectoTools</h1>
 <p align="center">Lightweight, zero-bloat utilities for everyday workflows.</p>
+
 # Changelog
 
 All notable changes to **AlwaysOnTop** will be documented in this file.
