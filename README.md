@@ -6,7 +6,7 @@
 
 # AlwaysOnTop
 
-[![Latest Release](https://img.shields.io/github/v/release/simulator7/AlwaysOnTop)](https://github.com/simulator7/AlwaysOnTop)
+[![Latest Release](https://img.shields.io/github/v/release/quectoTools/AlwaysOnTop)](https://github.com/quectoTools/AlwaysOnTop)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A lightweight, zero-install Windows utility to toggle any application window **Always on Top** with a single click—using only built-in PowerShell and Win32 APIs.
