@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to **TogglePin** will be documented in this file.
+All notable changes to **AlwaysOnTop** will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com),
 and this project adheres to [Semantic Versioning](https://semver.org).
@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org).
 
 ## v1.0.0 - 2026-11-23
 ### Added
-- Initial release of `TogglePin.bat` and `TogglePin.ps1`.
+- Initial release of `AlwaysOnTop.bat` and `AlwaysOnTop.ps1`.
 - Click-to-target window selection using cursor hit-testing (`WindowFromPoint` and `GetAncestor` with `GA_ROOT`).
 - Automatic toggle between `HWND_TOPMOST` (`-1`) and `HWND_NOTOPMOST` (`-2`) via `SetWindowPos`.
 - Edge-triggered mouse button detection (`GetAsyncKeyState`) to prevent accidental double-click misfires.

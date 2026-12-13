@@ -1,6 +1,6 @@
-# TogglePin
+# AlwaysOnTop
 
-[![Latest Release](https://img.shields.io/github/v/release/simulator7/TogglePin)](https://github.com/simulator7/TogglePin)
+[![Latest Release](https://img.shields.io/github/v/release/simulator7/AlwaysOnTop)](https://github.com/simulator7/AlwaysOnTop)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A lightweight, zero-install Windows utility to toggle any application window **Always on Top** with a single click—using only built-in PowerShell and Win32 APIs.
@@ -17,22 +17,22 @@ A lightweight, zero-install Windows utility to toggle any application window **A
   - Compatible with both 64-bit and 32-bit Windows.
 
 ## Installation
-1. Download **`TogglePin.bat`** and **`TogglePin.ps1`** (or download the repository as a ZIP via **Code → Download ZIP** and extract it).
+1. Download **`AlwaysOnTop.bat`** and **`AlwaysOnTop.ps1`** (or download the repository as a ZIP via **Code → Download ZIP** and extract it).
 2. Keep both files together in the **same folder** (e.g., on your Desktop or in a `Tools` folder).
 
 ## Usage
-1. Double-click **`TogglePin.bat`**.
+1. Double-click **`AlwaysOnTop.bat`**.
 2. Click directly anywhere inside the application window you want to keep on top (or press **Esc** to cancel).
-3. To unpin the window later, double-click **`TogglePin.bat`** again and click the same window.
+3. To unpin the window later, double-click **`AlwaysOnTop.bat`** again and click the same window.
 
 ### Optional: Assign a Keyboard Shortcut
-1. Right-click **`TogglePin.bat`** → **Send to → Desktop (create shortcut)**.
+1. Right-click **`AlwaysOnTop.bat`** → **Send to → Desktop (create shortcut)**.
 2. Right-click the new shortcut → **Properties**.
 3. Click the **Shortcut key** field, press your preferred combination (e.g., `Ctrl + Alt + P`), and click **OK**.
 
 ## How It Works
-- **`TogglePin.bat`** launches `TogglePin.ps1` with `-NoProfile -ExecutionPolicy Bypass` for that single invocation without altering your system's global PowerShell execution policy.
-- **`TogglePin.ps1`** captures the cursor position on a fresh left-button press (`GetAsyncKeyState`), resolves the top-level application window (`WindowFromPoint` + `GetAncestor` with `GA_ROOT`), and toggles `HWND_TOPMOST` (`-1`) / `HWND_NOTOPMOST` (`-2`) via `SetWindowPos`.
+- **`AlwaysOnTop.bat`** launches `AlwaysOnTop.ps1` with `-NoProfile -ExecutionPolicy Bypass` for that single invocation without altering your system's global PowerShell execution policy.
+- **`AlwaysOnTop.ps1`** captures the cursor position on a fresh left-button press (`GetAsyncKeyState`), resolves the top-level application window (`WindowFromPoint` + `GetAncestor` with `GA_ROOT`), and toggles `HWND_TOPMOST` (`-1`) / `HWND_NOTOPMOST` (`-2`) via `SetWindowPos`.
 
 ## Limitations
 - Windows security restrictions (UIPI) prevent standard-privilege processes from modifying the z-order of windows running as **Administrator** (such as Task Manager).
