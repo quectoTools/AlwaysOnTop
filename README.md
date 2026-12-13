@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./githubLogo.svg" width="160" alt="quectoTools Logo" />
+</p>
+<h1 align="center">quectoTools</h1>
+<p align="center">Lightweight, zero-bloat utilities for everyday workflows.</p>
+
 # AlwaysOnTop
 
 [![Latest Release](https://img.shields.io/github/v/release/simulator7/AlwaysOnTop)](https://github.com/simulator7/AlwaysOnTop)
